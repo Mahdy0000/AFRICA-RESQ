@@ -22,7 +22,7 @@ all exposed through a FastAPI backend that feeds a real-time **dashboard**.
 | 📡 Fake sensor simulator | Continuous simulated telemetry (temperature, gas, smoke density, humidity, wind, battery, GPS, fire/smoke/survivor detections, risk, priority, recommendation). Runs automatically so dashboards always have live data. |
 | 🔌 API contract for the dashboard | The backend exposes every endpoint the frontend dashboard team needs (`/api/nearest_shelter`, `/api/sensor`, `/api/full`, `/api/route`, ...). The frontend dashboard itself is built by the frontend teammate — a basic reference page is served at `/map`. |
 | 🗄️ Data engineering | Every detection — from the camera (YOLO) **and** the fake sensor simulator — is automatically persisted to a SQLite store (`data/africa_resq.db`) plus an append-only JSONL export (`data/events.jsonl`), queryable via `/api/events*`. |
-| 🚁 Perception (optional) | YOLO fire/smoke detection pipeline (`src/perception.py`, `live_pipeline.py`, `webcam.py`) for real camera input. |
+| 🚁 Perception (optional) | YOLO fire/smoke detection pipeline (`src/perception.py`, `src/live_pipeline.py`, `src/webcam.py`) for real camera input. |
 
 ## Demo
 
