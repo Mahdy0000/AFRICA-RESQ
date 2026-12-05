@@ -328,3 +328,7 @@ the fake sensor simulator and the full API (including live sensor telemetry).
 
 AFRICA RESQ is developed as an AI-powered decision-support system for emergency
 response and search-and-rescue operations, hackathon build targeting Egypt.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
